@@ -28,7 +28,3 @@
 - **베타 개발판:** `0.5.x-beta` (버그 수정·보정), `0.6.0-beta` ~ `0.9.0-beta` (주요 기능 추가)
 - **정식 배포판:** `1.0.0` (macOS · Windows 통합 검증 완료 시)
 
-## John 시리즈
-
-- `WinM-John` · `JohnView` · `JohnShot` · `JohnEdit`
-- 소스 저장소: `https://github.com/johnkaiser119/texteditor`
